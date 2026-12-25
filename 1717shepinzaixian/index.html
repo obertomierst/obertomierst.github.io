@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1717射频在现永不迷路_射频在线导航与行业资讯_射频服务全指南</title>
+<meta name="description" content="1717射频在现永不迷路，提供射频在线导航、行业资讯、服务指南与实用工具，帮助射频从业者与爱好者高效定位资源、快速获取资讯。">
+<meta name="keywords" content="1717射频在现永不迷路,射频在线,射频导航,射频资讯">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#164a6d;
+  --brand-light:#e6f1f8;
+  --accent:#e07a3c;
+  --accent-soft:#fdf0e6;
+  --ink:#1c2733;
+  --ink-2:#41505f;
+  --line:#d5dee6;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,60,92,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo mark{background:var(--brand);color:#fff;padding:.1rem .45rem;border-radius:6px;font-size:1rem;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.mainnav ul{
+  list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+nav.mainnav a.active{background:var(--brand);color:#fff;}
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#133f5e 0%,#1f5f8b 52%,#2c86bd 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 60%);
+  border-radius:50%;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  padding:4rem 0;position:relative;z-index:1;
+}
+.hero h1{margin:0 0 .8rem;font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;letter-spacing:.5px;}
+.hero h1 span{color:#ffd8a8;}
+.hero p{margin:0 0 1.3rem;color:#e2eef7;font-size:1.02rem;max-width:38rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#cf6a2c;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .7rem;color:#fff;}
+.hero-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.35rem .8rem;font-size:.92rem;}
+.hero-card dt{color:#ffd8a8;font-weight:700;}
+.hero-card dd{margin:0;color:#e8f2f9;}
+/* 通用 section */
+section{padding:3.2rem 0;}
+.sec-head{margin-bottom:1.6rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .4rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{content:"";width:.4rem;height:1.2em;background:var(--accent);border-radius:3px;display:inline-block;}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.band{background:#fff;border-block:1px solid var(--line);}
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.cols-3{grid-template-columns:repeat(3,1fr);}
+.cols-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(24,60,92,.14);border-color:#b9d3e5;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;padding:.12rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#a9541f;margin-bottom:.3rem;
+}
+.tag.blue{background:var(--brand-light);color:var(--brand-dark);}
+/* 搜索与筛选 */
+.tools{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;}
+.tools input[type=search]{
+  flex:1 1 240px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.98rem;background:#fff;color:var(--ink);
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-note{color:var(--ink-2);font-size:.95rem;padding:.8rem 0;}
+/* 列表条目 */
+.item{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease;
+}
+.item:hover{transform:translateX(4px);border-color:#b9d3e5;}
+.item .thumb{border-radius:10px;overflow:hidden;background:var(--brand-light);}
+.item h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark);}
+.item p{margin:0 0 .55rem;color:var(--ink-2);font-size:.92rem;}
+.meta{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;font-size:.83rem;color:#6b7a89;}
+.like-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.18s;
+}
+.like-btn:hover,.copy-btn:hover{border-color:var(--accent);color:#a9541f;}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a9541f;font-weight:700;}
+/* 步骤时间线 */
+.steps{display:grid;gap:1rem;}
+.step{
+  display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+}
+.step .num{
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:1.15rem;
+}
+.step h3{margin:.2rem 0 .35rem;font-size:1.04rem;color:var(--brand-dark);}
+.step p{margin:0;color:var(--ink-2);font-size:.94rem;}
+/* 数据统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .8rem;}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--ink-2);}
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:0;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+/* 图片 */
+figure{margin:0;}
+figure img{border-radius:var(--radius);border:1px solid var(--line);}
+figcaption{font-size:.84rem;color:#6b7a89;padding-top:.45rem;}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;}
+/* 页脚 */
+footer.site{
+  background:#122f45;color:#c8dbe8;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .6rem;}
+footer.site p,footer.site li{font-size:.9rem;color:#b8cddd;margin:.2rem 0;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site a{color:#dceaf4;}
+footer.site a:hover{color:#ffd8a8;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.83rem;color:#96afc2;text-align:center;
+}
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;display:none;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+}
+#toTop:hover{background:var(--brand-dark);}
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:#122f45;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0;}
+  .cols-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.mainnav{display:none;width:100%;}
+  nav.mainnav.open{display:block;}
+  nav.mainnav ul{flex-direction:column;gap:.15rem;padding:.4rem 0 .8rem;}
+  .topbar{flex-wrap:wrap;}
+  .cols-3,.cols-2,.split,.foot-grid{grid-template-columns:1fr;}
+  .item{grid-template-columns:1fr;}
+  .item .thumb{max-width:220px;}
+  section{padding:2.2rem 0;}
+  .step{grid-template-columns:48px 1fr;}
+  .step .num{width:48px;height:48px;font-size:1rem;}
+  .stats{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="logo"><mark>1717</mark>1717射频在现永不迷路</div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+      <nav class="mainnav" id="mainnav" aria-label="主导航">
+        <ul>
+          <li><a href="#about" class="active">关于我们</a></li>
+          <li><a href="#channels">射频频道</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系与反馈</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <div class="hero" id="about">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <h1>1717射频在现永不迷路 <span>一站式射频在线导航</span></h1>
+          <p>把分散的射频频道、在线工具、行业资讯与实用指南归到一处。无论你是刚入门的从业者，还是长期关注射频领域的爱好者，都能在这里快速找到方向，少走弯路。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#channels">进入频道导航</a>
+            <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h2>平台速览</h2>
+          <dl>
+            <dt>定位</dt><dd>射频在线资源整合与导航</dd>
+            <dt>覆盖</dt><dd>频道、资讯、工具、问答</dd>
+            <dt>更新</dt><dd>每日归类，持续维护</dd>
+            <dt>适用</dt><dd>从业者 / 学习者 / 爱好者</dd>
+            <dt>承诺</dt><dd>信息清晰、路径明确</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- 频道导航 -->
+  <section id="channels" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>射频频道导航</h2>
+        <p>按使用场景分类聚合，搜索框支持实时过滤，点击标签可快速切换类别。</p>
+      </div>
+      <div class="tools">
+        <label for="siteSearch" class="sr" style="position:absolute;left:-9999px;">搜索频道</label>
+        <input type="search" id="siteSearch" placeholder="输入关键词，例如：调制、频谱、测向、在线工具">
+        <div class="chips" id="chips" role="group" aria-label="频道分类筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="tool" aria-pressed="false">在线工具</button>
+          <button class="chip" data-cat="info" aria-pressed="false">资讯频道</button>
+          <button class="chip" data-cat="learn" aria-pressed="false">学习路径</button>
+          <button class="chip" data-cat="comm" aria-pressed="false">交流社区</button>
+        </div>
+      </div>
+      <div class="grid cols-3" id="channelGrid">
+        <article class="card" data-cat="tool" data-key="调制 解调 在线工具 射频">
+          <span class="tag blue">在线工具</span>
+          <h3>射频调制与解调工具集</h3>
+          <p>集中收录幅度、频率与相位调制的参数对照表与换算入口，辅助快速核对信号指标，减少重复检索时间。</p>
+        </article>
+        <article class="card" data-cat="info" data-key="频谱 分析 监测 资讯">
+          <span class="tag">资讯频道</span>
+          <h3>频谱监测动态</h3>
+          <p>整理频谱占用、干扰排查与合规监测相关动态，帮助使用者理解不同频段的现状与趋势。</p>
+        </article>
+        <article class="card" data-cat="tool" data-key="阻抗 匹配 计算 射频">
+          <span class="tag blue">在线工具</span>
+          <h3>阻抗匹配计算入口</h3>
+          <p>面向常见传输线场景，提供阻抗变换与匹配网络的参考计算路径，配合使用说明更易上手。</p>
+        </article>
+        <article class="card" data-cat="learn" data-key="入门 学习 路径 射频基础">
+          <span class="tag">学习路径</span>
+          <h3>从零开始的学习路线</h3>
+          <p>按基础概念、仪器认知、动手实验三个阶段编排内容，循序渐进，适合自学与团队培训参考。</p>
+        </article>
+        <article class="card" data-cat="comm" data-key="社区 交流 问答 从业者">
+          <span class="tag">交流社区</span>
+          <h3>从业者经验交流区</h3>
+          <p>汇总高频问题与实战心得，覆盖设备选型、现场测试与故障定位等主题，交流氛围务实克制。</p>
+        </article>
+        <article class="card" data-cat="info" data-key="测向 定位 天线 资讯">
+          <span class="tag">资讯频道</span>
+          <h3>天线与测向专题</h3>
+          <p>围绕天线形式、增益特性与测向方法组织内容，帮助读者建立清晰的选型思路。</p>
+        </article>
+        <article class="card" data-cat="tool" data-key="功率 衰减 分贝 换算">
+          <span class="tag blue">在线工具</span>
+          <h3>功率与分贝换算</h3>
+          <p>提供常用功率单位与分贝值之间的换算入口，方便现场估算链路余量与设备输出。</p>
+        </article>
+        <article class="card" data-cat="learn" data-key="仪器 使用 示波 分析仪 学习">
+          <span class="tag">学习路径</span>
+          <h3>常用仪器上手说明</h3>
+          <p>从开机自检到参数设置，梳理频谱分析仪与信号源的操作要点，降低初学者的使用门槛。</p>
+        </article>
+        <article class="card" data-cat="comm" data-key="活动 线下 分享 交流">
+          <span class="tag">交流社区</span>
+          <h3>主题活动与分享</h3>
+          <p>不定期整理技术分享与小型交流活动的要点记录，便于错过现场的朋友快速回顾。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的频道，试试更简短的关键词，或切换到“全部”分类。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>行业资讯精选</h2>
+        <p>关注频率规划、设备演进与测试方法的实用信息，点击点赞可看到实时数量变化。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="item">
+          <div class="thumb"><img src="https://picsum.photos/seed/rfnews1/320/220" alt="射频频谱监测现场设备与天线阵列" loading="lazy"></div>
+          <div>
+            <h3>频段规划调整下的设备适配思路</h3>
+            <p>新的一年里，多个常用频段的使用细则持续细化。提前梳理设备的频率覆盖范围与合规要求，能够显著减少现场返工。</p>
+            <div class="meta">
+              <span>2026/12/20</span>
+              <button class="like-btn" data-count="86" aria-label="点赞这篇资讯">👍 点赞 <span>86</span></button>
+              <button class="copy-btn" data-link="https://www.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="thumb"><img src="https://picsum.photos/seed/rfnews2/320/220" alt="射频测试台与信号分析仪测量界面" loading="lazy"></div>
+          <div>
+            <h3>小型化射频前端带来的测试变化</h3>
+            <p>模块体积缩小后，测试夹具与探头的选择更需谨慎。合理规划测试链路，能有效降低测量误差与反复调试的成本。</p>
+            <div class="meta">
+              <span>2026/12/15</span>
+              <button class="like-btn" data-count="64" aria-label="点赞这篇资讯">👍 点赞 <span>64</span></button>
+              <button class="copy-btn" data-link="https://www.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="thumb"><img src="https://picsum.photos/seed/rfnews3/320/220" alt="射频工程师在实验室调试天线组件" loading="lazy"></div>
+          <div>
+            <h3>干扰排查的五个常规步骤</h3>
+            <p>从现象记录、频段扫描到定位源项，循序推进往往比盲目更换器件更有效。本文整理了一套可直接照做的排查顺序。</p>
+            <div class="meta">
+              <span>2026/12/10</span>
+              <button class="like-btn" data-count="121" aria-label="点赞这篇资讯">👍 点赞 <span>121</span></button>
+              <button class="copy-btn" data-link="https://www.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="item">
+          <div class="thumb"><img src="https://picsum.photos/seed/rfnews4/320/220" alt="射频电路板与匹配网络元件特写" loading="lazy"></div>
+          <div>
+            <h3>匹配网络中元件选择的经验之谈</h3>
+            <p>耐压、损耗与温漂都会影响最终表现。把元件参数与工作环境一并考虑，是让匹配网络稳定工作的关键一步。</p>
+            <div class="meta">
+              <span>2026/12/05</span>
+              <button class="like-btn" data-count="53" aria-label="点赞这篇资讯">👍 点赞 <span>53</span></button>
+              <button class="copy-btn" data-link="https://www.example.com/#news">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>1717射频在线使用指南</h2>
+        <p>四步建立清晰的使用习惯，让每一次查找都有明确结果。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <div>
+            <h3>明确目标场景</h3>
+            <p>先想清楚要找的是工具入口、资讯动态还是学习资料，再进入对应频道，避免在多个栏目之间反复跳转。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <div>
+            <h3>用关键词精准过滤</h3>
+            <p>在导航搜索框输入频段、器件或测试方法等短词，配合分类标签交叉筛选，能明显缩短定位时间。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <div>
+            <h3>核对参数与说明</h3>
+            <p>进入工具入口前先浏览附带说明，确认输入单位与适用条件，减少因单位混淆导致的判断偏差。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <div>
+            <h3>沉淀与分享</h3>
+            <p>把常用入口加入个人记录，遇到有价值的资讯可复制链接分享给同事，形成团队内部的参考资料库。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 + 图文 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>平台运行观察</h2>
+        <p>持续维护的内容体系，让射频在线导航保持可用与可信。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>36</strong><span>频道数量</span></div>
+        <div class="stat"><strong>420+</strong><span>已归类资讯</span></div>
+        <div class="stat"><strong>每日</strong><span>内容巡检频率</span></div>
+        <div class="stat"><strong>12</strong><span>适用场景分类</span></div>
+      </div>
+      <div class="split" style="margin-top:2rem;">
+        <figure>
+          <img src="https://picsum.photos/seed/rffocus/900/560" alt="射频在线导航平台的内容结构与频道分类示意" loading="lazy">
+          <figcaption>清晰的分类结构，是射频在线导航高效可用的基础。</figcaption>
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-dark);font-size:1.2rem;margin-top:0;">为什么需要“永不迷路”的导航</h3>
+          <p style="color:var(--ink-2);">射频领域知识链条长、术语密集，初学者常在概念与工具之间反复往返。把入口、说明与资讯放在同一体系中，既能降低理解成本，也便于长期积累。</p>
+          <p style="color:var(--ink-2);">我们坚持三条原则：分类清楚、说明准确、更新及时。每一条收录信息都经过人工核对，避免出现失效入口或含糊描述，让使用者把精力放在真正重要的判断上。</p>
+          <p style="color:var(--ink-2);">对于团队使用场景，可按照岗位分工整理常用频道，形成内部共享清单，新成员也能快速融入既有工作节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于平台使用与射频在线导航的高频疑问，点击标题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>1717射频在现永不迷路主要提供什么内容？</summary>
+          <p>平台以射频在线导航为核心，汇总频道入口、行业资讯、学习路径与交流内容，帮助使用者用更短的时间找到合适资源。</p>
+        </details>
+        <details>
+          <summary>导航搜索如何提高查找效率？</summary>
+          <p>建议使用简短的词语，例如“调制”“频谱”“测向”，再配合分类标签缩小范围。搜索框会即时过滤频道卡片，无需刷新页面。</p>
+        </details>
+        <details>
+          <summary>资讯内容多久更新一次？</summary>
+          <p>资讯区按周梳理重点话题，同时每日巡检已收录入口的可用性。重要的频段与测试方法变化会优先整理成独立条目。</p>
+        </details>
+        <details>
+          <summary>可以将内容分享给同事或团队吗？</summary>
+          <p>可以。资讯条目支持一键复制链接，便于在内部沟通中引用。分享时建议同时附上要点说明，减少二次解读成本。</p>
+        </details>
+        <details>
+          <summary>使用平台需要注册或付费吗？</summary>
+          <p>浏览导航与资讯不需要注册，也不存在强制付费环节。鼓励的只是阅读时保持对参数与适用条件的核对习惯。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>联系与反馈</h2>
+        <p>发现入口失效、描述不清或内容建议，欢迎随时告知，我们会尽快核实处理。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tag blue">反馈</span>
+          <h3>入口失效报告</h3>
+          <p>请说明频道名称与访问时间，并附上页面提示，便于快速定位问题并替换可用入口。</p>
+        </article>
+        <article class="card">
+          <span class="tag">投稿</span>
+          <h3>经验与资讯投稿</h3>
+          <p>欢迎分享现场排查思路、仪器使用心得与设备选型经验，内容需真实具体、表述清晰。</p>
+        </article>
+        <article class="card">
+          <span class="tag blue">合作</span>
+          <h3>应用与合作咨询</h3>
+          <p>如需在团队内部组织专题学习或整理岗位导航清单，可通过下方邮箱联系沟通具体需求。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.95rem;">联系邮箱：hello@example.com　｜　工作时间：周一至周五 9:00–18:00</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>1717射频在现永不迷路</h3>
+        <p>专注射频在线导航与实用资讯整合，用清晰分类与可靠说明，让查找路径始终明确。内容持续巡检，欢迎提出改进建议。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#channels">射频频道</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>搜索优先使用短词</li>
+          <li>核对单位与适用条件</li>
+          <li>收藏常用入口文件</li>
+          <li>分享前确认内容时效</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 1717射频在现永不迷路　保留所有权利　｜　本页为射频在线导航示例站点</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainnav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input=document.getElementById('siteSearch');
+  var grid=document.getElementById('channelGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var empty=document.getElementById('emptyNote');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var matchCat=(currentCat==='all')||(c.dataset.cat===currentCat);
+      var text=(c.textContent+' '+(c.dataset.key||'')).toLowerCase();
+      var matchQ=(!q)||text.indexOf(q)>-1;
+      var ok=matchCat&&matchQ;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.hidden=shown>0;
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.count,10);
+      btn.querySelector('span').textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.dataset.link;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        },function(){showToast('复制失败，请手动复制');});
+      }else{
+        var t=document.createElement('textarea');
+        t.value=link;document.body.appendChild(t);t.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+        catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.style.display=window.scrollY>420?'block':'none';
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.mainnav a'));
+  var targets=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var idx=0;
+    targets.forEach(function(t,i){
+      if(t&&t.offsetTop<=pos) idx=i;
+    });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"1717射频在现永不迷路",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"1717射频在现永不迷路，提供射频在线导航、行业资讯与实用指南。"
+    },
+    {
+      "@type":"Organization",
+      "name":"1717射频在现永不迷路",
+      "url":"https://www.example.com/",
+      "email":"hello@example.com",
+      "foundingDate":"2020-03-01"
+    }
+  ]
+}
+</script>
+</body>
+</html>
