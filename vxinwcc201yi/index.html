@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v信wcc201_专业微信服务合作_v信wcc201资源对接平台</title>
+<meta name="description" content="v信wcc201品牌官方站点，提供v信wcc201服务咨询、资源对接、案例解析与合作指引，助力企业与个人高效开展微信生态协作。">
+<meta name="keywords" content="v信wcc201,微信服务合作,资源对接,微信生态,咨询指引">
+<link rel="canonical" href="https://www.wcc201.example/">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-2:#4f8fc0;
+  --brand-soft:#e8f1f8;
+  --accent:#e07a3f;
+  --ink:#1d2530;
+  --ink-2:#3d4a5a;
+  --muted:#6b7a8c;
+  --line:#d9e2ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,37,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+nav.primary ul{
+  list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap;
+}
+nav.primary a{color:var(--ink-2);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.primary a:hover,nav.primary a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1e4266 0%,#2f5d8a 45%,#4f8fc0 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:70%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.18),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:.5em}
+.hero p.lead{font-size:1.02rem;color:#e6f0f9;max-width:38em}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9672f;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1.02rem;margin-bottom:.7rem}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#e6f0f9;font-size:.93rem}
+.hero-card li{margin-bottom:.35rem}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head p{color:var(--muted)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;align-items:center}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(29,37,48,.13)}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .icon{
+  width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;font-size:1.05rem;
+}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active,.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.empty-tip{color:var(--muted);font-size:.92rem;display:none}
+
+/* article list */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;display:grid;grid-template-columns:132px 1fr;gap:1.1rem;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(29,37,48,.12)}
+.article img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.article h3{margin-bottom:.35rem}
+.article .meta{color:var(--muted);font-size:.82rem;margin-bottom:.5rem}
+.article p{font-size:.94rem;color:var(--ink-2);margin-bottom:.7rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.mini-btn{
+  background:var(--brand-soft);border:1px solid transparent;color:var(--brand);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff}
+.mini-btn.liked{background:#fdece2;color:#c9672f;border-color:#f4c9ae}
+.mini-btn.saved{background:#e6f4ea;color:#2f7d4f;border-color:#bfe0cb}
+.share-hint{font-size:.78rem;color:var(--accent);opacity:0;transition:opacity .3s}
+.share-hint.show{opacity:1}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-2);margin:0}
+
+/* stats band */
+.band{
+  background:#1e4266;color:#fff;border-radius:var(--radius);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 1.4rem;text-align:center;
+}
+.band .num{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800;color:#ffd9bf}
+.band .lab{font-size:.85rem;color:#c9dcec}
+
+/* footer */
+footer.site{background:#16263a;color:#c6d4e2;padding:2.2rem 0 1.2rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem}
+footer.site a{color:#a9c4dc}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.4rem;padding-top:1rem;font-size:.84rem;color:#8ea6bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1d2530;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#234a70}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.primary{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.2rem}
+  nav.primary a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2,.band{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">v信<span>wcc201</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">品牌概述</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#cases">案例动态</a></li>
+        <li><a href="#guide">合作指引</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌官方站点 · 微信生态协作</span>
+        <h1 id="heroTitle">v信wcc201：以专业协作连接每一次微信沟通</h1>
+        <p class="lead">v信wcc201 专注微信生态下的服务咨询与资源对接，围绕账号运营、沟通效率、内容协同与合规指引，为个人与团队提供清晰、稳定、可落地的合作方案。我们不追逐概念，更在意每一次沟通是否真正有效。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#services">了解服务能力</a>
+          <a class="btn btn-ghost" href="#cases">查看案例动态</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="核心要点">
+        <h3>v信wcc201 三件事</h3>
+        <ul>
+          <li>咨询服务路径清晰，回复及时可追踪</li>
+          <li>资源对接流程透明，双方需求先对齐</li>
+          <li>全程遵循平台规范，拒绝违规操作</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Overview</div>
+        <h2 id="overviewTitle">关于 v信wcc201 的品牌定位</h2>
+        <p>在微信已成为日常沟通主阵地的今天，真正稀缺的并不是工具，而是能把工具用对、把沟通做实的伙伴。v信wcc201 由此出发，将服务拆解为咨询、对接、协同与复盘四个环节，让每一次合作都有据可依。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>需求先对齐</h3>
+          <p>在启动任何方案前，v信wcc201 会先梳理目标人群、沟通场景与预期结果，避免方向偏差带来的时间浪费。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>过程可追踪</h3>
+          <p>从初次咨询到阶段验收，全流程节点清晰记录，partner 可随时了解进度，减少反复确认带来的沟通成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>规范是底线</h3>
+          <p>所有服务都在平台规则框架内开展，v信wcc201 明确不承接任何违规诉求，坚持以长期信誉换取长期合作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle" style="background:#eef4f9">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Services</div>
+        <h2 id="servicesTitle">v信wcc201 的四大服务能力</h2>
+        <p>服务围绕微信生态展开，覆盖咨询、内容、对接与运营复盘，既适合初次接触的个人用户，也适合需要规范化协作的团队客户。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="v信wcc201 团队围绕沟通方案进行讨论" loading="lazy">
+        </div>
+        <div>
+          <h3>咨询与诊断</h3>
+          <p>针对微信沟通中的效率瓶颈、账号运营困惑与内容排期问题，v信wcc201 提供一对一诊断，输出可执行的改进清单，而不是泛泛而谈的建议。</p>
+          <h3>内容协同与排期</h3>
+          <p>协助梳理朋友圈、社群与公众号的内容节奏，建立统一的话术库与素材库，让不同成员对外表达保持一致的品牌口径。</p>
+          <h3>资源对接与撮合</h3>
+          <p>在双方明确需求与边界的前提下，v信wcc201 提供匹配建议与对接支持，帮助合作双方减少无意义的试探，把精力放在真正的价值交换上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Insights</div>
+        <h2 id="casesTitle">案例动态与行业观察</h2>
+        <p>以下内容为 v信wcc201 团队整理的公开观察与协作笔记，可按类别筛选，也可直接搜索关键词快速定位。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索案例、关键词，如：社群 / 排期" aria-label="搜索案例与观察">
+        <button class="tag active" data-cat="all" aria-pressed="true">全部</button>
+        <button class="tag" data-cat="运营" aria-pressed="false">运营</button>
+        <button class="tag" data-cat="对接" aria-pressed="false">对接</button>
+        <button class="tag" data-cat="内容" aria-pressed="false">内容</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的内容，试试更换关键词。</p>
+
+      <div id="caseList" style="display:grid;gap:1rem">
+        <article class="article" data-cat="运营">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=480&q=70" alt="v信wcc201 社群运营排期表整理现场" loading="lazy">
+          <div>
+            <h3>社群活跃度回升的三个月：v信wcc201 的复盘笔记</h3>
+            <div class="meta">运营 · 2026/11/18 · 阅读约 3 分钟</div>
+            <p>某本地生活团队在 v信wcc201 建议下重建社群分层，先解决“无人应答”的老问题，再逐步引入主题日与答疑机制，三个月后有效互动率明显回升。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="36">👍 点赞 <span>36</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn share">分享</button>
+              <span class="share-hint">链接已复制</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="对接">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=480&q=70" alt="v信wcc201 合作双方就对接需求进行沟通" loading="lazy">
+          <div>
+            <h3>对接前先写一页纸：v信wcc201 推荐的需求说明模板</h3>
+            <div class="meta">对接 · 2026/10/30 · 阅读约 4 分钟</div>
+            <p>v信wcc201 在多次撮合中发现，模糊的需求是合作最大的成本。用一页纸写清目标、预算区间、时间窗口与不可妥协项，能显著缩短前期磨合。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="28">👍 点赞 <span>28</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn share">分享</button>
+              <span class="share-hint">链接已复制</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="内容">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=480&q=70" alt="v信wcc201 内容素材库与话术库整理" loading="lazy">
+          <div>
+            <h3>让对外表达不走样：v信wcc201 的话术库搭建方法</h3>
+            <div class="meta">内容 · 2026/10/12 · 阅读约 3 分钟</div>
+            <p>当团队人数增加，统一口径比统一头像更难。v信wcc201 建议按场景建立话术卡片，标注适用对象与禁忌表述，新人上手即可用。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="41">👍 点赞 <span>41</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn share">分享</button>
+              <span class="share-hint">链接已复制</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="运营">
+          <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=480&q=70" alt="v信wcc201 服务回访与数据复盘会议" loading="lazy">
+          <div>
+            <h3>复盘不该只看数字：v信wcc201 建议加上三类定性记录</h3>
+            <div class="meta">运营 · 2026/09/26 · 阅读约 3 分钟</div>
+            <p>数字说明结果，过程决定能否复制。v信wcc201 建议在周报中保留客户原话、异议记录与临时调整原因，这些才是下轮优化的原料。</p>
+            <div class="actions">
+              <button class="mini-btn like" data-count="19">👍 点赞 <span>19</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+              <button class="mini-btn share">分享</button>
+              <span class="share-hint">链接已复制</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle" style="background:#eef4f9">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Process</div>
+        <h2 id="guideTitle">与 v信wcc201 合作的四步指引</h2>
+        <p>合作流程保持简单直观，避免不必要的环节，也不回避必要的确认。</p>
+      </div>
+      <div class="band" style="margin-bottom:1.4rem">
+        <div><div class="num">1</div><div class="lab">提交需求</div></div>
+        <div><div class="num">2</div><div class="lab">方案沟通</div></div>
+        <div><div class="num">3</div><div class="lab">执行与同步</div></div>
+        <div><div class="num">4</div><div class="lab">复盘与续期</div></div>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>提交需求</h3>
+          <p>通过页面底部的联系方式说明目标与时间安排，v信wcc201 会在一个工作日内给出初步回应。</p>
+        </article>
+        <article class="card">
+          <h3>方案沟通</h3>
+          <p>围绕可实现性与风险点展开讨论，确认服务范围、周期与验收标准后再进入执行阶段。</p>
+        </article>
+        <article class="card">
+          <h3>复盘与续期</h3>
+          <p>阶段性结束后提供复盘要点，是否续期完全由客户决定，不设置任何自动续费或隐形条款。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">关于 v信wcc201 的常见问题</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">v信wcc201 主要提供哪些服务？</button>
+          <div class="faq-a"><p>服务集中在微信生态相关咨询、内容协同、资源对接与运营复盘，具体组合按实际需求确定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">合作流程需要多久？</button>
+          <div class="faq-a"><p>需求清晰的情况下，首轮沟通通常在一个工作日内完成，方案确认后即可按约定周期推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">是否承接不符合平台规则的需求？</button>
+          <div class="faq-a"><p>不承接。v信wcc201 坚持在平台规范内开展服务，这也是长期口碑的基础。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何联系并获取更多资料？</button>
+          <div class="faq-a"><p>可发送邮件至 hello@wcc201.example，说明需求方向，我们会回复相应的资料与合作说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>v信wcc201</h3>
+        <p style="font-size:.92rem">v信wcc201 致力于在微信生态中提供规范、透明、可复盘的咨询与对接服务，让每一次沟通都更有效率。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <p><a href="#overview">品牌概述</a></p>
+        <p><a href="#services">服务能力</a></p>
+        <p><a href="#cases">案例动态</a></p>
+        <p><a href="#faq">常见问答</a></p>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <p>邮箱：hello@wcc201.example</p>
+        <p>服务时间：工作日 9:00–18:00</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 v信wcc201 版权所有</span>
+      <span>v信wcc201 官方站点 · 微信生态协作服务</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"v信wcc201",
+  "url":"https://www.wcc201.example/",
+  "description":"v信wcc201 品牌官方站点，提供微信生态下的服务咨询、资源对接与运营复盘协作。",
+  "email":"hello@wcc201.example",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@wcc201.example",
+    "availableLanguage":["zh-CN"]
+  },
+  "sameAs":["https://www.wcc201.example/"]
+}
+</script>
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tags = document.querySelectorAll('.tag');
+  var articles = document.querySelectorAll('#caseList .article');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(a){
+      var cat = a.getAttribute('data-cat');
+      var text = a.textContent.toLowerCase();
+      var matchCat = (currentCat === 'all' || cat === currentCat);
+      var matchQ = (!q || text.indexOf(q) > -1);
+      var show = matchCat && matchQ;
+      a.style.display = show ? 'grid' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); x.setAttribute('aria-pressed','false'); });
+      t.classList.add('active');
+      t.setAttribute('aria-pressed','true');
+      currentCat = t.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        likeBtn.classList.add('liked');
+        span.textContent = base + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+      return;
+    }
+    var shareBtn = e.target.closest('.share');
+    if(shareBtn){
+      var box = shareBtn.closest('.actions');
+      var hint = box.querySelector('.share-hint');
+      var url = location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          hint.classList.add('show');
+          setTimeout(function(){ hint.classList.remove('show'); }, 1800);
+        }, function(){
+          showToast('分享链接：' + url);
+        });
+      } else {
+        showToast('分享链接：' + url);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
